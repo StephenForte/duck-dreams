@@ -1,6 +1,11 @@
 {
   "nights": [
     {
+      "date": "2026-12-25",
+      "mood": "calm, buoyant, lucky",
+      "comic": true
+    },
+    {
       "date": "2026-12-24",
       "mood": "pleased, steady, brave",
       "comic": true
