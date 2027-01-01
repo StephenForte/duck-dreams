@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "mood": "wobbly, patient, then tickled",
+  "paragraphs": [
+    "Yellow Duck Sweater had been waiting so long that moss was growing on its left foot. The start line was there. The finish flag was there, lying on the floor. The hill was not. Rain blew sideways across the arena, and the duck's neck shivered one motor at a time. It practised leaning into a slope. With no slope to lean into, it fell on its face, got up, and practised waiting instead. At last something came shuffling out of the rain, puffing. It was the hill, the size of a sofa cushion.",
+    "The duck respected it anyway. It lifted one foot to begin, and the hill flinched. Could a hill be nervous? Ducks walked up this one every day, and it had never been up anything itself. The duck bent its wobbly knees, stretched out its neck like a ramp, and held still. The hill started at the heels. It tickled, and it slid back twice. Past the knitted duckling it went, over the collar, up the long neck, and onto the flat white top of the duck's head, where it sat down. The rain thinned to drips. A river as narrow as a shoelace ran off the edge, past one round eye, and a very small sheep walked to the summit to see the view."
+  ],
+  "text": "Yellow Duck Sweater had been waiting so long that moss was growing on its left foot. The start line was there. The finish flag was there, lying on the floor. The hill was not. Rain blew sideways across the arena, and the duck's neck shivered one motor at a time. It practised leaning into a slope. With no slope to lean into, it fell on its face, got up, and practised waiting instead. At last something came shuffling out of the rain, puffing. It was the hill, the size of a sofa cushion.\n\nThe duck respected it anyway. It lifted one foot to begin, and the hill flinched. Could a hill be nervous? Ducks walked up this one every day, and it had never been up anything itself. The duck bent its wobbly knees, stretched out its neck like a ramp, and held still. The hill started at the heels. It tickled, and it slid back twice. Past the knitted duckling it went, over the collar, up the long neck, and onto the flat white top of the duck's head, where it sat down. The rain thinned to drips. A river as narrow as a shoelace ran off the edge, past one round eye, and a very small sheep walked to the summit to see the view.",
+  "imagePrompt": "Yellow Duck Sweater, a small two-legged tabletop robot. Its head is a smooth, chunky white plastic shell shaped like a small loaf of bread: about one and a half times as long front to back as it is tall, deep and boxy with softly rounded corners and a mostly flat top. It is not a round dome or ball, and not a long thin tube. It has an orange trim along the bottom edge and a small orange hinge on each side. At the front of the head is a single round camera eye: a black lens inside a thick orange-yellow ring. It has no beak and no mouth. The head sits on a tall, thin neck, about as tall as the head is long, made of stacked black servo motors with a few loose black wires, leaning slightly forward. Its body is a small, boxy white torso with rounded corners. It has no arms and no hands. Its short legs are black servo joints with white plastic covers on the hips, knees slightly bent. Its feet are flat and rounded like duck feet, orange on top with yellow soles. It wears a small, chunky-knit, bright lemon-yellow crewneck sweater over its white torso, slightly too big, with a ribbed collar, cuffs, and hem. Knitted into the front of the sweater is a simple cartoon duckling: pale yellow body with a thick black outline, a black dot eye, a curved line for its wing, an orange beak, and orange feet. A single full-color comic page with six panels of equal size in a grid of two columns and three rows, separated by clean white gutters, read left to right and top to bottom. The same robot duck appears in every panel and looks identical each time, unless a panel says otherwise. No speech bubbles, captions, sound effects, panel numbers, or any other text. Panel 1: In a big empty arena at night with rain blowing sideways, the robot duck in its yellow sweater stands waiting alone behind a white painted start line, with a tuft of green moss growing on its left foot and a small plain red flag lying on the bare floor ahead. Panel 2: The robot duck in its yellow sweater lies tipped forward flat on its face on the wet, empty arena floor, its orange feet sticking up behind it, with rain splashing around it and no hill anywhere. Panel 3: The robot duck in its yellow sweater, standing again at the white start line, stares down at a tiny round grassy green hill the size of a sofa cushion that has shuffled out of the rain, dripping and leaving a wet trail behind it. Panel 4: The robot duck in its yellow sweater holds one orange foot in the air above the tiny grassy hill, which leans away and squashes itself down shyly, its grass blades standing on end. Panel 5: The robot duck in its yellow sweater crouches low with bent knees and its neck stretched forward like a ramp, while the tiny grassy hill climbs up its back, over the sweater, toward its neck, leaving drops of water behind. Panel 6: Close up as the rain thins to a few drips and a thin crescent moon shows in a high window, the robot duck in its yellow sweater stands very still with the tiny grassy hill sitting on the flat top of its white head, a stream as narrow as a shoelace trickling down past its round camera eye, and one very small white sheep standing on the top of the hill looking out. Warm children's comic art: clean confident ink outlines, soft flat colors with gentle shading, a dreamy night palette, cozy and a little surreal. Friendly for an 11-year-old. No text, letters, logos, or numbers anywhere in the image. Real people do not appear.",
+  "panels": [
+    "In a big empty arena at night with rain blowing sideways, the robot duck in its yellow sweater stands waiting alone behind a white painted start line, with a tuft of green moss growing on its left foot and a small plain red flag lying on the bare floor ahead.",
+    "The robot duck in its yellow sweater lies tipped forward flat on its face on the wet, empty arena floor, its orange feet sticking up behind it, with rain splashing around it and no hill anywhere.",
+    "The robot duck in its yellow sweater, standing again at the white start line, stares down at a tiny round grassy green hill the size of a sofa cushion that has shuffled out of the rain, dripping and leaving a wet trail behind it.",
+    "The robot duck in its yellow sweater holds one orange foot in the air above the tiny grassy hill, which leans away and squashes itself down shyly, its grass blades standing on end.",
+    "The robot duck in its yellow sweater crouches low with bent knees and its neck stretched forward like a ramp, while the tiny grassy hill climbs up its back, over the sweater, toward its neck, leaving drops of water behind.",
+    "Close up as the rain thins to a few drips and a thin crescent moon shows in a high window, the robot duck in its yellow sweater stands very still with the tiny grassy hill sitting on the flat top of its white head, a stream as narrow as a shoelace trickling down past its round camera eye, and one very small white sheep standing on the top of the hill looking out."
+  ],
+  "idea": null,
+  "telemetry": {
+    "moon": "waning crescent, 40%",
+    "weather": "rain likely, near 57°F high",
+    "portfolio": [
+      {
+        "symbol": "SPCX",
+        "change": 0.89
+      },
+      {
+        "symbol": "BTC",
+        "change": -2.66
+      },
+      {
+        "symbol": "GE",
+        "change": -2.98
+      }
+    ],
+    "training": "feed unreachable"
+  }
+}
