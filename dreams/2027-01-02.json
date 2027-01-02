@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "mood": "fidgety, then delighted",
+  "paragraphs": [
+    "The audience had arrived early, and it was all clouds. They squeezed in through the doors sideways, grey and polite, and sat two to a seat, holding their rain in. It was not due until ten o'clock. Yellow Duck Sweater stood on the stage, under a lamp that buzzed, with twenty seconds to fill and a left knee that would not stop clicking. It sat. It stood. It tilted its head. Nobody clapped, because nobody had hands. The duck knew how that was. Then it quacked, and the whole back row rumbled.",
+    "Was a rumble a good vote or a bad one? The duck quacked again to find out. Quack, rumble. Quack quack, rumble rumble. The knee was clicking anyway, so the duck let it keep time, and sang its little song over the top. The front row began to bulge, trying not to laugh. At nineteen seconds the duck bowed, leaned too far, said \"wheee,\" and landed flat on its face. Every cloud let go at once. Afterwards the clouds floated up off their seats, small and white and hiccupping, and bumped along the ceiling. Each seat had a puddle in it, and each puddle had the same thin moon. The duck climbed down, sweater dripping, and went along the front row to count them."
+  ],
+  "text": "The audience had arrived early, and it was all clouds. They squeezed in through the doors sideways, grey and polite, and sat two to a seat, holding their rain in. It was not due until ten o'clock. Yellow Duck Sweater stood on the stage, under a lamp that buzzed, with twenty seconds to fill and a left knee that would not stop clicking. It sat. It stood. It tilted its head. Nobody clapped, because nobody had hands. The duck knew how that was. Then it quacked, and the whole back row rumbled.\n\nWas a rumble a good vote or a bad one? The duck quacked again to find out. Quack, rumble. Quack quack, rumble rumble. The knee was clicking anyway, so the duck let it keep time, and sang its little song over the top. The front row began to bulge, trying not to laugh. At nineteen seconds the duck bowed, leaned too far, said \"wheee,\" and landed flat on its face. Every cloud let go at once. Afterwards the clouds floated up off their seats, small and white and hiccupping, and bumped along the ceiling. Each seat had a puddle in it, and each puddle had the same thin moon. The duck climbed down, sweater dripping, and went along the front row to count them.",
+  "imagePrompt": "Yellow Duck Sweater, a small two-legged tabletop robot. Its head is a smooth, chunky white plastic shell shaped like a small loaf of bread: about one and a half times as long front to back as it is tall, deep and boxy with softly rounded corners and a mostly flat top. It is not a round dome or ball, and not a long thin tube. It has an orange trim along the bottom edge and a small orange hinge on each side. At the front of the head is a single round camera eye: a black lens inside a thick orange-yellow ring. It has no beak and no mouth. The head sits on a tall, thin neck, about as tall as the head is long, made of stacked black servo motors with a few loose black wires, leaning slightly forward. Its body is a small, boxy white torso with rounded corners. It has no arms and no hands. Its short legs are black servo joints with white plastic covers on the hips, knees slightly bent. Its feet are flat and rounded like duck feet, orange on top with yellow soles. It wears a small, chunky-knit, bright lemon-yellow crewneck sweater over its white torso, slightly too big, with a ribbed collar, cuffs, and hem. Knitted into the front of the sweater is a simple cartoon duckling: pale yellow body with a thick black outline, a black dot eye, a curved line for its wing, an orange beak, and orange feet. A single full-color comic page with six panels of equal size in a grid of two columns and three rows, separated by clean white gutters, read left to right and top to bottom. The same robot duck appears in every panel and looks identical each time, unless a panel says otherwise. No speech bubbles, captions, sound effects, panel numbers, or any other text. Panel 1: On a small wooden theatre stage under one warm hanging lamp, the robot duck in its yellow sweater stands looking out at rows of red seats filling up with plump grey rain clouds that are squeezing in sideways through the hall doors. Panel 2: Seen from the side of the stage, the robot duck in its yellow sweater sits on the boards with its head tilted, one knee joint trembling, while rows of round grey clouds sit perfectly still in the red seats and watch. Panel 3: The robot duck in its yellow sweater stands tall at the front of the stage with its neck stretched up as it quacks, and the back row of dark grey clouds glows from inside with soft flickers of golden light. Panel 4: The robot duck in its yellow sweater dances on the stage with one orange foot lifted, while the grey clouds in the front row swell up round and tight, bulging over the arms of their seats as if trying not to laugh. Panel 5: The robot duck in its yellow sweater lies flat on its face on the stage with its orange feet in the air, while every cloud in the theatre pours out rain at once, splashing over the red seats. Panel 6: In the quiet, dripping theatre, with small fluffy white clouds bumping along the ceiling and a thin crescent moon in the skylight, the robot duck in its soaked yellow sweater walks along the front row of red seats, looking down at a round puddle on each seat with a thin crescent moon reflected in every one. Warm children's comic art: clean confident ink outlines, soft flat colors with gentle shading, a dreamy night palette, cozy and a little surreal. Friendly for an 11-year-old. No text, letters, logos, or numbers anywhere in the image. Real people do not appear.",
+  "panels": [
+    "On a small wooden theatre stage under one warm hanging lamp, the robot duck in its yellow sweater stands looking out at rows of red seats filling up with plump grey rain clouds that are squeezing in sideways through the hall doors.",
+    "Seen from the side of the stage, the robot duck in its yellow sweater sits on the boards with its head tilted, one knee joint trembling, while rows of round grey clouds sit perfectly still in the red seats and watch.",
+    "The robot duck in its yellow sweater stands tall at the front of the stage with its neck stretched up as it quacks, and the back row of dark grey clouds glows from inside with soft flickers of golden light.",
+    "The robot duck in its yellow sweater dances on the stage with one orange foot lifted, while the grey clouds in the front row swell up round and tight, bulging over the arms of their seats as if trying not to laugh.",
+    "The robot duck in its yellow sweater lies flat on its face on the stage with its orange feet in the air, while every cloud in the theatre pours out rain at once, splashing over the red seats.",
+    "In the quiet, dripping theatre, with small fluffy white clouds bumping along the ceiling and a thin crescent moon in the skylight, the robot duck in its soaked yellow sweater walks along the front row of red seats, looking down at a round puddle on each seat with a thin crescent moon reflected in every one."
+  ],
+  "idea": null,
+  "telemetry": {
+    "moon": "waning crescent, 30%",
+    "portfolio": [
+      {
+        "change": 0.89,
+        "symbol": "SPCX"
+      },
+      {
+        "change": -4.92,
+        "symbol": "BTC"
+      },
+      {
+        "change": -2.98,
+        "symbol": "GE"
+      }
+    ],
+    "training": "feed unreachable",
+    "weather": "mostly dry, mid 50s°F high, rain after 10pm"
+  }
+}
