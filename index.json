@@ -1,6 +1,11 @@
 {
   "nights": [
     {
+      "date": "2027-01-02",
+      "mood": "fidgety, then delighted",
+      "comic": true
+    },
+    {
       "date": "2027-01-01",
       "mood": "wobbly, patient, then tickled",
       "comic": true
